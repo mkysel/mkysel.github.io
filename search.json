@@ -1,7 +1,8 @@
 ---
 ---
+{% assign items = site.posts | concat: site.challenges %}
 [
-  {% for post in site.posts %}
+  {% for post in items %}
     {
 
       "title"    : "{% if post.title != "" %}{{ post.title | escape }}{% else %}{{ post.excerpt | strip_html |  escape | strip }}{%endif%}",

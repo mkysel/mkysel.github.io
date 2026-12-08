@@ -98,6 +98,15 @@ collections:
     output: true
     permalink: /:path/
 
+# Collection documents don't get a layout automatically (only posts/pages do),
+# so give challenges the post layout explicitly.
+defaults:
+  - scope:
+      path: ""
+      type: challenges
+    values:
+      layout: post
+
 include: ['_pages']
 
 paginate: 6
