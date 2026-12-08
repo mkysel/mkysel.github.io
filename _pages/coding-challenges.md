@@ -221,5 +221,6 @@ Solutions to LeetCode problems, in Python and Go.
 - [Copy List with Random Pointer](/leetcode-copy-list-with-random/)
 - [Min Stack](/leetcode-min-stack/)
 - [Course Schedule II](/leetcode-course-schedule-ii-solution/)
+- [Find All Possible Recipes from Given Supplies](/leetcode-find-all-possible-recipes-solution/)
 
 </div>
