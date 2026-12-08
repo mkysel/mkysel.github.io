@@ -14,7 +14,7 @@ permalink: /coding-challenges/
 
 I worked through every one of these by hand, the slow way, before there was a model that would hand me the answer. That was the point. You do not learn an algorithm by reading its solution; you learn it by getting it wrong a few times first. Even now, with an LLM a keystroke away, knowing how to solve these yourself still matters.
 
-The solutions are split between Codility and HackerRank.
+The solutions are split between Codility, HackerRank and LeetCode.
 
 ## Codility
 
@@ -208,5 +208,18 @@ Solutions to previous HackerRank challenges. Most are in Python 2; some are in C
 - [HackerRank ‘Utopian Tree’ Solution](/hackerrank-utopiantree-solution/)
 - [HackerRank ‘Waiter’ Solution](/hackerrank-waiter-solution/)
 - [HackerRank ‘Weighted Uniform Strings’ Solution](/hackerrank-weighted-uniform-strings-solution/)
+
+</div>
+
+## LeetCode
+
+Solutions to LeetCode problems, in Python and Go.
+
+<div class="cols cols-2" markdown="1">
+
+- [Merge Sorted Array](/leetcode-in-place-merge/)
+- [Copy List with Random Pointer](/leetcode-copy-list-with-random/)
+- [Min Stack](/leetcode-min-stack/)
+- [Course Schedule II](/leetcode-course-schedule-ii-solution/)
 
 </div>
